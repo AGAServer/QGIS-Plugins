@@ -13,7 +13,7 @@ Kênh hỗ trợ kỹ thuật:
 
 Miễn trừ trách nhiệm:
 Plugin chỉ mang tính chất hỗ trợ nghiệp vụ và tham khảo. Trong quá trình xử lý, biên tập dữ liệu có thể phát sinh sai số; người dùng cần tự kiểm tra và chịu hoàn toàn trách nhiệm khi sử dụng kết quả đầu ra.]]></about>
-    <version>3.6</version>
+    <version>3.7</version>
     <qgis_minimum_version>3.0</qgis_minimum_version>
     <qgis_maximum_version>3.99</qgis_maximum_version>
     <homepage>https://www.dnaplugin.id.vn</homepage>
