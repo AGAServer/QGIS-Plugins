@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
-  <pyqgis_plugin name="DoanNgocAnPlugin" version="3.6">
+  <pyqgis_plugin name="DoanNgocAnPlugin" version="3.7">
     <description>Công cụ tiện ích hỗ trợ Kỹ thuật Lâm nghiệp trên QGIS.</description>
     <about><![CDATA[Bộ công cụ hỗ trợ biên tập bản đồ và nghiệp vụ kỹ thuật lâm nghiệp trên QGIS, phát triển bởi Đoàn Ngọc Ấn.
 
